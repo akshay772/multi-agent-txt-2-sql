@@ -1,0 +1,88 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data files
+data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data files (common in notebooks)
+**/*.png
+**/*.csv
+**/*.json
+**/*.pkl
+*.pickle
+*.h5
+*.hdf5
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.pdf
+
+# Model files
+*.model
+*.bin
+*.pt
+*.pth
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Qdrant cache (specific to your project)
+qdrant_cache/
+*.qdrant
+
+# API keys and secrets
+.env
+.env.local
+.env.*.local
+secrets.json
+config_local.py
