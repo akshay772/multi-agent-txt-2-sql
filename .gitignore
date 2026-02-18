@@ -9,6 +9,7 @@ data/
 __pycache__/
 *.py[cod]
 *$py.class
+*/*.lock
 
 # Distribution / packaging
 .Python
@@ -29,6 +30,7 @@ wheels/
 *.egg
 
 # Virtual environments
+**
 .venv/
 venv/
 env/
